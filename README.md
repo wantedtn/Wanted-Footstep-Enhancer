@@ -1,5 +1,5 @@
 # 🎧 Wanted Footstep Enhancer
-<img width="1920" height="1080" alt="Untitled-1" src="https://github.com/user-attachments/assets/656d8b8c-a405-4001-9120-6a142e31123f" />
+<img width="3200" height="3814" alt="Wanted Footstep Enhancer features" src="https://github.com/user-attachments/assets/796f495c-66c8-41d9-b062-1bf9991b6b08" />
 
 
 **Hear them before they see you.**
