@@ -82,7 +82,7 @@ The app processes audio at the playback-device level. It does not modify PUBG fi
 
 ## 🔒 Audio Processing & Game Compatibility
 
-- No PUBG file modifications
+- No game modifications
 - No game memory access
 - No DLL injection
 - No direct anti-cheat interaction
