@@ -7,6 +7,12 @@
 Wanted Footstep Enhancer is a lightweight Windows audio application designed for PUBG players. It brings quiet footsteps and movement forward, controls sudden loud sounds, and preserves the game's natural stereo positioning.
 
 The app processes audio at the playback-device level. It does not modify PUBG files, inject code into the game, or access game memory.
+## 🚀 Explore the Wanted Family
+<a href="https://wantedapps.pages.dev/" target="_blank">
+  <img width="2560" height="1280" alt="Wanted Apps" src="https://github.com/user-attachments/assets/9feb3462-fb9b-453c-bf80-c852af9750d8" />
+</a>
+
+<!-- Add application screenshot here -->
 
 ---
 
