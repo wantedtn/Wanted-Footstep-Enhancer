@@ -1,6 +1,6 @@
 
 # 🎧 Wanted Footstep Enhancer
-<img width="3200" height="3926" alt="7a380995-51de-4c24-956b-7d18bb2c5fc2" src="https://github.com/user-attachments/assets/3f7121d4-f7fc-4cb4-b087-eca115a27d63" />
+<img width="3200" height="3926" alt="step" src="https://github.com/user-attachments/assets/4bdf2707-ac4a-41fe-99a9-f0a371029281" />
 
 **Hear them before they see you.**
 
